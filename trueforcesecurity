@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>True Force Security</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#0a0c10;
+  color:white;
+}
+
+/* NAVBAR */
+nav{
+  background:#111;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+}
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  padding:100px;
+  text-align:center;
+}
+.hero h1{
+  font-size:60px;
+  color:orange;
+}
+
+/* BUTTON */
+.btn{
+  padding:10px 20px;
+  background:orange;
+  border:none;
+  cursor:pointer;
+}
+
+/* SERVICES */
+.services{
+  padding:50px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  padding:20px;
+  background:#1a1a1a;
+  border-radius:10px;
+}
+
+/* SOS */
+.sos{
+  text-align:center;
+  padding:50px;
+}
+.sos button{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  background:red;
+  color:white;
+  font-size:20px;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  padding:20px;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>True Force</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>True Force Security</h1>
+  <p>Professional Security Services in Pune</p>
+  <button class="btn">Get Service</button>
+</div>
+
+<!-- SERVICES -->
+<div class="services">
+  <div class="card">
+    <h3>Residential Security</h3>
+    <p>Security for homes and societies</p>
+  </div>
+  <div class="card">
+    <h3>Corporate Security</h3>
+    <p>Office & IT company protection</p>
+  </div>
+  <div class="card">
+    <h3>CCTV</h3>
+    <p>Camera monitoring systems</p>
+  </div>
+</div>
+
+<!-- SOS -->
+<div class="sos">
+  <h2>Emergency SOS</h2>
+  <button onclick="alert('Calling Emergency...')">SOS</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 True Force Security</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  alert("Theme Changed!");
+}
+</script>
+
+</body>
+</html>
